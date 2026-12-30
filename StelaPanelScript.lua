@@ -25,7 +25,7 @@ local GAMES = {
 	[4639625707] = {
 		name = "War Tycoon",
 		run = function()
-			loadstring(game:HttpGet("https://raw.githubusercontent.com/Stela-lab/stela-wartycoon.9Z/main/wartycoon.lua"))()
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/Stela-lab/stela-wartycoon.9Z/main/mainscript"))()
 		end,
 	},
 }
