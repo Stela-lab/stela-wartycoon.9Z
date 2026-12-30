@@ -25,7 +25,7 @@ local GAMES = {
 	[4639625707] = {
 		name = "War Tycoon",
 		run = function()
-			-- PEGA AQUI TU SCRIPT DE WAR TYCOON
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/Stela-lab/stela-wartycoon.9Z/main/StelaPanelScript.lua"))()
 
 			print("[Stela] War Tycoon detectado, key correcta")
 		end,
